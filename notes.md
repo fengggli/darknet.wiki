@@ -1,1 +1,2 @@
-yolo and tiny yolo, using different cfg files.
+- yolo and tiny yolo, using different cfg files.
+- two weights files 203M and 63.4M, pretrained
